@@ -1,1 +1,1 @@
-![Hstats](https://i.imgur.com/ONa6uXi.jpg)
+![hstats](https://user-images.githubusercontent.com/39810994/40809601-34a4c5da-6555-11e8-9e51-0b010f7e97e0.jpg)
